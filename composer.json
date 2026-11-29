@@ -16,7 +16,9 @@
         "field"
     ],
     "require": {
-        "silverstripe/framework": "^6.0"
+        "php": "^8.3",
+        "silverstripe/framework": "^6.0",
+        "sunnysideup/uudi": "*"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
