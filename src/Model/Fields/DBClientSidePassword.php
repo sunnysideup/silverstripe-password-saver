@@ -2,12 +2,13 @@
 
 namespace Sunnysideup\PasswordSaver\Model\Fields;
 
+use SilverStripe\Forms\FormField;
 use BadMethodCallException;
 use SilverStripe\Core\Convert;
 use SilverStripe\ORM\DataObject;
 use SilverStripe\ORM\FieldType\DBVarchar;
 use Sunnysideup\PasswordSaver\Form\ClientSidePasswordField;
-use Sunnysideup\UUDI\Api\HashCreator;
+use Sunnysideup\UUID\Api\HashCreator;
 
 class DBClientSidePassword extends DBVarchar
 {
@@ -50,7 +51,7 @@ class DBClientSidePassword extends DBVarchar
      * @param null|mixed $title
      * @param null|mixed $params
      */
-    public function scaffoldFormField($title = null, $params = null)
+    public function scaffoldFormField(?string $title = null, array $params = []): ?FormField
     {
         return ClientSidePasswordField::create($this->name, $title);
     }

@@ -8,4 +8,4 @@
 - src/Model/Fields/DBClientSidePassword.php: `formInner()` puts `$link` and `$this->value` into HTML unescaped. Use `Convert::raw2att()`.
 
 ## ⚠️ Upgrade work still to do
-- composer.json: the code uses `Sunnysideup\UUDI\Api\HashCreator` (sunnysideup/uudi) but the package isn't in `require`. Add it with an SS6-compatible version.
+- composer.json: the code uses `Sunnysideup\UUID\Api\HashCreator` (sunnysideup/uudi) but the package isn't in `require`. Add it with an SS6-compatible version.

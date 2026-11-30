@@ -4,7 +4,7 @@
 
 - ⚠️ **BREAKING CHANGE:** Silverstripe support is now `silverstripe/framework: ^6.0` only. Support for `^4.0` and `^5.0` is dropped. Stay on the previous release of this module if you are on SS4 or SS5.
 
-**🚨 CRITICAL REVIEW REQUIRED: `composer.json` does not declare `sunnysideup/uudi`, but the code uses `Sunnysideup\UUDI\Api\HashCreator`. Add `sunnysideup/uudi` to `require` with an SS6-compatible version, and confirm that version installs. Otherwise the class will be missing at runtime.**
+**🚨 CRITICAL REVIEW REQUIRED: `composer.json` does not declare `sunnysideup/uudi`, but the code uses `Sunnysideup\UUID\Api\HashCreator`. Add `sunnysideup/uudi` to `require` with an SS6-compatible version, and confirm that version installs. Otherwise the class will be missing at runtime.**
 
 ## API changes
 
