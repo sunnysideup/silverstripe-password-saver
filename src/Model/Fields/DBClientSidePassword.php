@@ -7,7 +7,7 @@ use SilverStripe\Core\Convert;
 use SilverStripe\ORM\DataObject;
 use SilverStripe\ORM\FieldType\DBVarchar;
 use Sunnysideup\PasswordSaver\Form\ClientSidePasswordField;
-use Sunnysideup\UUDI\Api\HashCreator;
+use Sunnysideup\UUID\Api\HashCreator;
 
 class DBClientSidePassword extends DBVarchar
 {
