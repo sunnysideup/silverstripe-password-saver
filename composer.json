@@ -18,7 +18,7 @@
     "require": {
         "php": "^8.3",
         "silverstripe/framework": "^6.0",
-        "sunnysideup/uudi": "dev-main"
+        "sunnysideup/uuid": "dev-main"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
