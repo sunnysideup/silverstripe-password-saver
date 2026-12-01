@@ -56,7 +56,7 @@ class ClientSidePasswordField extends ReadonlyField
     /**
      * @return mixed|string
      */
-    public function getFormattedValue()
+    public function getFormattedValue(): mixed
     {
         // Get raw value
         $value = $this->dataValue();
