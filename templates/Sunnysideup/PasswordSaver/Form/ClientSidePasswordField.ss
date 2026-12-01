@@ -1,4 +1,4 @@
 <div class="client-side-password">
-    $Value
+    $FormattedValue
     <% if $ManagerLink %><a href="$ManagerLink.RAW"><i>Password Manager</i> ↗</a><% end_if %>
 </div>
