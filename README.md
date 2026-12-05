@@ -8,13 +8,21 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/password-saver/d/monthly)](https://packagist.org/packages/sunnysideup/password-saver)
 
 
-## Documentation
+## TL;DR
+
+You can use this like any other password field
 
 
+```php
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/password-saver/classes.xhtml)
+class MyDataObject extends DataObject
+{
+
+    private static $db = [
+        'Password' => 'Varchar'
+    ];
+}
+```
 
 
 ## Requirements
