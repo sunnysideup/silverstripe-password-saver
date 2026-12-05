@@ -16,6 +16,7 @@
     "field"
   ],
   "require": {
+    "php": "^8.4",
     "silverstripe/framework": "^6.3.10",
     "sunnysideup/uuid": "dev-main"
   },
